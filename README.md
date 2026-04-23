@@ -1,23 +1,23 @@
 # Customer Feedback Survey App
 
-A React-based customer feedback survey application built as part of an SDE Frontend Internship assessment.
+This is a simple and interactive customer feedback survey application built using React.  
+The project was developed as part of a Frontend Internship assessment to demonstrate UI design, state management, and user interaction handling.
 
 ---
 
 ## 🚀 Features
 
-- Welcome screen with greeting and start button
-- Dynamic question rendering (easily scalable for new questions)
-- Rating-based questions (1–5 and 1–10 scale)
-- Text input question support
-- Next and Previous navigation
-- Skip functionality (via Next button)
+- Clean welcome screen with a start button
+- Dynamic questions (easy to add more questions later)
+- Supports rating questions (1–5 and 1–10 scale)
+- Text input for open feedback
+- Navigation between questions (Next / Previous)
+- Skip functionality (handled via Next button)
 - Progress indicator (e.g., 1/5, 2/5)
-- Custom confirmation dialog before submission
-- LocalStorage integration to store responses
-- Unique session tracking using timestamp
-- Survey completion status stored as `COMPLETED`
-- Thank You screen with auto redirect to welcome screen
+- Confirmation dialog before final submission
+- Stores responses using browser LocalStorage
+- Each survey session is uniquely identified
+- Thank You screen with auto redirect after submission
 
 ---
 
@@ -30,4 +30,16 @@ A React-based customer feedback survey application built as part of an SDE Front
 
 ---
 
+## 📦 How to Run the Project
 
+1. Clone the repository:
+
+```bash
+git clone https://github.com/arjunmawri81/customer-survey-app.git
+
+
+cd customer-survey-app
+Install dependencies:
+npm install
+Start the development server:
+npm run dev
